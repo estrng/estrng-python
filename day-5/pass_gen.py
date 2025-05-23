@@ -31,7 +31,7 @@ def get_random_symbols(hard=False) -> str:
         return random.choice(pass_gen_char.symbols)
 
 
-def get_pass_config() -> str:
+def get_pass_config():
     global pass_size, amount_letters, amount_numbers, amount_symbols
     os.system("clear")
     pass_size = int(input("How many characters would you like in your password? "))
